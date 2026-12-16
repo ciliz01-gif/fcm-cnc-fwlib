@@ -1,0 +1,12 @@
+# Build outputs
+*.so*
+*.dll
+*.lib
+
+# OneDrive temp files
+*~
+*.tmp
+
+# IDE
+.vscode/
+.idea/
